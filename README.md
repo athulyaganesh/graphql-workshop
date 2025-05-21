@@ -6,7 +6,7 @@ Welcome! This is your starter project for the "Build Your First API with GraphQL
 
 1. Clone the repo:
    ```bash
-   git clone git clone https://github.com/YOUR_USERNAME/graphql-workshop.git
+   git clone git clone github.com/isha-talegaonkar/graphql-workshop
 cd graphql-workshop
    cd graphql-workshop
    ```
