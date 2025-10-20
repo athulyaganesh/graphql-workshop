@@ -31,7 +31,7 @@ cd graphql-workshop
    }
    ```
 
-## ✅ What You'll Learn
+## What You'll Learn
 - GraphQL schema basics
 - How resolvers work
 - Querying data with GraphQL Playground
