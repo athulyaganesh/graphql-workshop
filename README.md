@@ -1,8 +1,8 @@
-# 🚀 GraphQL Starter API: GHC Workshop
+# GraphQL Starter API: GHC Workshop
 
 Welcome! This is your starter project for the "Build Your First API with GraphQL" workshop.
 
-## 🛠️ Setup Instructions
+## Setup Instructions
 
 1. Clone the repo:
    ```bash
