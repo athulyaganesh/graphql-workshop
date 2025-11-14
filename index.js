@@ -7,6 +7,7 @@ const typeDefs = gql`
     id: ID!
     title: String!
     author: String!
+    publishedYear: Int!
   }
 
   type Query {
@@ -14,7 +15,7 @@ const typeDefs = gql`
   }
 
   type Mutation {
-    addBook(title: String!, author: String!): Book
+    addBook(title: String!, author: String!, publishedYear: Int!): Book
   }
 `;
 
@@ -24,8 +25,8 @@ const resolvers = {
     books: () => books,
   },
   Mutation: {
-    addBook: (_, { title, author }) => {
-      const newBook = { id: String(books.length + 1), title, author };
+    addBook: (_, { title, author, publishedYear }) => {
+      const newBook = { id: String(books.length + 1), title, author, publishedYear };
       books.push(newBook);
       return newBook;
     },
